@@ -1,105 +1,80 @@
+**[中文](README.md) · [English](README.en.md)**
+
 # Action Bias vs. Utility Theory in Stock Exchange Market
-### A Measure of "Degree"
+### 股票交易市场中的行动偏差与效用理论：对"程度"的一种度量
 
-**Author:** Quan Zhong
-**Supervisor:** Dr Dunli Li
-**Degree:** BSc in Economics, Department of Economics, University College London
-**Date:** April 2025
-**Word count:** 7,824
+**作者：** Quan Zhong
+**导师：** Dunli Li 博士
+**学位：** 经济学学士（BSc in Economics），伦敦大学学院经济系
+**日期：** 2025 年 4 月
+**词数：** 7,824 词
 
-📄 **[Read the dissertation (PDF)](./QuanZhong_ActionBias_BScDissertation_UCL_2025.pdf)**
-
----
-
-## Abstract
-
-Classical expected utility theory assumes individuals maximise expected returns. Extensive
-empirical evidence shows that actual investor behaviour deviates from that assumption.
-Behavioural economics offers an alternative account, with cognitive biases and decision-making
-heuristics doing the explanatory work. Among these, **action bias** — the tendency to act even
-absent a clear rational incentive — has drawn increasing attention.
-
-This dissertation asks whether investor decisions in the Chinese stock market are better
-explained by behavioural models than by classical utility-based frameworks, and it quantifies
-the size of the divergence.
-
-**Method.** Daily trading data from the Shanghai Stock Exchange Composite Index (SSEC),
-29 December 2014 to 27 December 2024. A **probit** model is estimated for the probability of
-investor action. The behavioural variables are a bright-line indicator (BL), investor experience
-(exp) and lagged action (lag_action); lagged profit (lag_profit) serves as the proxy for marginal
-return under utility theory. Control variables include lagged price levels and trading volume.
-Pre-processing covers log-transformation, centring and lag generation, followed by robustness
-checks for multicollinearity and residual autocorrelation.
-
-**Conclusion.** Behavioural indicators carry substantially more explanatory power than marginal
-profit. The psychological threshold moves action probability; experience dampens it; inertia
-dominates. The traditional utility framework does not adequately describe observed decisions.
-
-**Keywords:** Behavioural Economics, Probit Regression, Stock Market Decision-Making
+📄 **[阅读论文全文（PDF）](./QuanZhong_ActionBias_BScDissertation_UCL_2025.pdf)**
 
 ---
 
-## Contents
+## 摘要
 
-| Chapter | Title | Page |
+古典期望效用理论假定个体最大化期望收益。大量经验证据显示，投资者的实际行为偏离了这一假定。行为经济学提供了另一条解释路径，其解释力落在认知偏差与决策启发式之上。其中，**行动偏差（action bias）**——即便不存在明确的理性激励仍倾向于采取行动——正受到越来越多的关注。
+
+本文追问：中国股票市场中的投资者决策，究竟更适合由行为模型解释，还是更适合由古典的效用框架解释；并对二者之间偏离的幅度作出量化。
+
+**方法。** 使用上海证券交易所综合股价指数（SSEC）2014 年 12 月 29 日至 2024 年 12 月 27 日的日度交易数据，采用 **probit** 模型估计投资者采取行动的概率。行为变量为亮线（bright line）指示变量（BL）、投资者经验（exp）与滞后行动（lag_action）；滞后利润（lag_profit）用作效用理论下边际收益的代理变量。控制变量包括滞后价格水平与成交量。预处理涵盖对数变换、中心化与滞后项生成，随后针对多重共线性与残差自相关进行稳健性检验。
+
+**结论。** 行为指标的解释力显著强于边际利润。心理阈值会推动行动概率；经验会抑制这一概率；惯性居于支配地位。传统效用框架不足以描述所观察到的决策。
+
+**关键词：** 行为经济学、Probit 回归、股票市场决策
+
+---
+
+## 目录
+
+| 章 | 标题 | 页码 |
 | --- | --- | --- |
-| 1 | Abstract | 6 |
-| 2 | Introduction | 7 |
-| 3 | Literature Review | 9 |
-| 3.1 | Historical path | 9 |
-| 3.2 | Action bias, model, relations and determinants | 10 |
-| 3.3 | Why action bias in the stock market | 14 |
-| 3.4 | Research gap | 15 |
-| 3.5 | Conclusion | 16 |
-| 4 | Theoretical model construction | 17 |
-| 4.1 | Traditional Utility model (TU) | 17 |
-| 4.2 | Action Bias model (AB) | 17 |
-| 5 | Regression | 19 |
-| 5.1 | Data | 19 |
-| 5.2 | Regression design | 22 |
-| 5.3 | Regression result | 24 |
-| 6 | Real-world application | 31 |
-| 7 | Conclusion | 33 |
-| — | References | 36 |
-| — | Appendix | 39 |
+| 1 | 摘要 | 6 |
+| 2 | 引言 | 7 |
+| 3 | 文献综述 | 9 |
+| 3.1 | 历史脉络 | 9 |
+| 3.2 | 行动偏差：模型、关联与决定因素 | 10 |
+| 3.3 | 股票市场中为何出现行动偏差 | 14 |
+| 3.4 | 研究缺口 | 15 |
+| 3.5 | 小结 | 16 |
+| 4 | 理论模型的构建 | 17 |
+| 4.1 | 传统效用模型（TU） | 17 |
+| 4.2 | 行动偏差模型（AB） | 17 |
+| 5 | 回归 | 19 |
+| 5.1 | 数据 | 19 |
+| 5.2 | 回归设计 | 22 |
+| 5.3 | 回归结果 | 24 |
+| 6 | 现实应用 | 31 |
+| 7 | 结论 | 33 |
+| — | 参考文献 | 36 |
+| — | 附录 | 39 |
 
-## Headline results
+## 主要结果
 
-Two utility specifications are compared on the same sample. The behavioural one writes
-utility as a weighted sum of the three drivers; the classical one takes expected return and
-its variance.
+在同一份样本上比较两种效用设定。行为设定把效用写成三个驱动因素的加权和；古典设定取期望收益及其方差。
 
-**The psychological threshold moves action.** The bright-line coefficient is positive and
-significant, between 0.162 and 0.213 (p < 0.05): the closer the price sits to a psychologically
-salient boundary, the more likely the investor acts. Marginal effect **+7.43%** (p = 0.020).
+**心理阈值会移动行动。** 亮线系数为正且显著，介于 0.162 与 0.213 之间（p < 0.05）：价格越接近具有心理显著性的边界，投资者越可能采取行动。边际效应 **+7.43%**（p = 0.020）。
 
-**Experience restrains.** The experience coefficient is negative throughout, between −0.0515
-and −0.115 (p < 0.01). Marginal effect **−2.67%** (p = 0.000): more experienced investors
-trade less impulsively.
+**经验起抑制作用。** 经验系数始终为负，介于 −0.0515 与 −0.115 之间（p < 0.01）。边际效应 **−2.67%**（p = 0.000）：经验越丰富的投资者，交易越不冲动。
 
-**Inertia dominates everything.** Lagged action enters at about 0.70 (p < 0.01) and its
-marginal effect is **+24.3 percentage points** (p = 0.000). Alone it explains more than the
-other two combined.
+**惯性压倒一切。** 滞后行动的系数约为 0.70（p < 0.01），其边际效应为 **+24.3 个百分点**（p = 0.000）。单此一项的解释力即超过其余两项之和。
 
-**Marginal profit explains almost nothing.** Used alone, lagged profit is positive and
-marginally significant (0.00424, p < 0.05). Once a loss indicator is controlled for, the
-coefficient collapses to 0.00243 and loses significance — the earlier result was partly picking
-up loss aversion. Marginal effect **0.05%, p = 0.418**, indistinguishable from the zero line.
+**边际利润几乎不具解释力。** 单独使用时，滞后利润为正且边际显著（0.00424，p < 0.05）。一旦控制损失指示变量，系数即收缩至 0.00243 并失去显著性——先前的结果部分是在捕捉损失厌恶。边际效应 **0.05%，p = 0.418**，与零线无从区分。
 
-Taken together, the three behavioural variables dominate a framework in which agents
-maximise marginal profit. The dissertation supplies a quantitative measure of that gap rather
-than only a qualitative claim.
+合而观之，三个行为变量压倒了以最大化边际利润为行为准则的框架。本文提供的是这一差距的定量测度，而非仅止于定性论断。
 
-## Repository contents
+## 仓库内容
 
 ```
 .
-├── QuanZhong_ActionBias_BScDissertation_UCL_2025.pdf   # full dissertation
-├── README.md                                           # this file
+├── QuanZhong_ActionBias_BScDissertation_UCL_2025.pdf   # 论文全文
+├── README.md                                           # 本文件
 └── LICENSE
 ```
 
-## Citing
+## 引用
 
 ```bibtex
 @bachelorthesis{zhong2025actionbias,
@@ -113,15 +88,14 @@ than only a qualitative claim.
 }
 ```
 
-## Related work
+（条目内容保持原样，未作翻译，可直接复制使用。）
 
-Later MSc dissertation by the same author, which formalises the bright line as a cost
-discontinuity and extends it to a population and to a market:
-[ucl-msc-dissertation-2026](https://github.com/SketchySaturn92-Tyq/ucl-msc-dissertation-2026).
+## 相关研究
 
-The myopic case analysed there (h = 1) is the same mechanism this dissertation measures
-empirically.
+同一作者其后完成的硕士论文，将亮线形式化为成本的不连续性，并把它推广至一个群体与一个市场：[ucl-msc-dissertation-2026](https://github.com/SketchySaturn92-Tyq/ucl-msc-dissertation-2026)。
 
-## Licence
+该文所分析的目光短浅情形（h = 1），正是本文以经验方法度量的同一机制。
 
-Copyright © 2025 Quan Zhong. All rights reserved. See [LICENSE](./LICENSE).
+## 许可
+
+Copyright © 2025 Quan Zhong. 保留所有权利。见 [LICENSE](./LICENSE)。
